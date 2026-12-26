@@ -1,0 +1,38 @@
+{
+    "0006A856": {
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "status": "AVAILABLE",
+        "location": "Shelf 1",
+        "borrowed_by": "-",
+        "due_date": "-",
+        "copies": 2
+    },
+    "E1D39066": {
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "status": "AVAILABLE",
+        "location": "Shelf 2",
+        "borrowed_by": "-",
+        "due_date": "-",
+        "copies": 1
+    },
+    "D15E7766": {
+        "title": "Introduction to Algorithms",
+        "author": "CLRS",
+        "status": "AVAILABLE",
+        "location": "Shelf 1",
+        "borrowed_by": "-",
+        "due_date": "-",
+        "copies": 3
+    },
+    "107ABB56": {
+        "title": "Embedded Systems Design",
+        "author": "Frank Vahid",
+        "status": "AVAILABLE",
+        "location": "Return Desk",
+        "borrowed_by": "-",
+        "due_date": "-",
+        "copies": 2
+    }
+}
